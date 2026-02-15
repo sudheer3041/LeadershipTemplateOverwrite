@@ -1,0 +1,102 @@
+/* body {
+    background-color:chartreuse;
+  }
+
+  .odsp-spartan-headerCell{
+    background: blue !important;
+  }
+
+  div[data-automationid="row-header"] div[role="columnheader"]{
+    background: blue !important;
+  } */
+
+  /* ...existing code... */
+/*
+ .cke_editable table:not(.customCells),
+ .cke_editable table:not(.customCells) td,
+ .cke_editable table:not(.customCells) th,
+ .cke_editable table:not(.customCells) tr,
+ .rte--ck5 > .ck-content table:not(.customCells),
+ .rte--ck5 > .ck-content table:not(.customCells) td,
+ .rte--ck5 > .ck-content table:not(.customCells) th,
+.rte--ck5 > .ck-content table:not(.customCells) tr {
+  border-style: none !important;
+} */
+
+
+
+#LeadderShipTemplate > table {
+  width: 100% !important;
+}
+
+
+/* top-level only, skip elements with inline "border" styles */
+/*
+ #LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > thead:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > tbody:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > tfoot:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > tr:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > tbody > tr:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > thead > tr:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]) > tfoot > tr:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > tbody > tr > td:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style:solid"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > thead > tr > th:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style:solid"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > tr > td:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style:solid"]):not([style*="border-style: solid"]),
+#LeadderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > tr > th:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]):not([style*="border-style:solid"]):not([style*="border-style: solid"])
+{
+  border: none !important;
+  border-style: none !important;
+} */
+
+#LeadderShipTemplate > table,
+#LeadderShipTemplate > table > thead, 
+#LeadderShipTemplate > table > tbody,
+#LeadderShipTemplate > table > tr,
+ #LeadderShipTemplate > table > tbody > tr, 
+#LeadderShipTemplate > table > tbody  > tr > td:not([style*="border-style"]):not([style*="border-style"]):not([style*="border:"]):not([style*="border-width"]):not([style*="border-right"]):not([style*="border-left"]):not([style*="border-top"]):not([style*="border-bottom"]) ,
+#LeadderShipTemplate > table > tbody > tr > th {
+    border: none !important;
+    border-style: none !important;
+}
+
+/* #LeadderShipTemplate table td:not([style*="border-style"]):not([style*="border-style:solid"]):not([style*="border:"]):not([style*="border-width"]):not([style*="border-right"]):not([style*="border-left"]):not([style*="border-top"]):not([style*="border-bottom"]),
+#LeadderShipTemplate table th:not([style*="border-style"]):not([style*="border-style:solid"]):not([style*="border:"]):not([style*="border-width"]):not([style*="border-right"]):not([style*="border-left"]):not([style*="border-top"]):not([style*="border-bottom"]),
+#LeaderShipTemplate table td:not([style*="border-style"]):not([style*="border-style:solid"]):not([style*="border:"]):not([style*="border-width"]):not([style*="border-right"]):not([style*="border-left"]):not([style*="border-top"]):not([style*="border-bottom"]),
+#LeaderShipTemplate table th:not([style*="border-style"]):not([style*="border-style:solid"]):not([style*="border:"]):not([style*="border-width"]):not([style*="border-right"]):not([style*="border-left"]):not([style*="border-top"]):not([style*="border-bottom"])
+{
+  border: none !important;
+  border-style: none !important;
+} */
+
+/*
+#LeaderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]),
+#LeaderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > tbody > tr > td:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"])
+#LeaderShipTemplate > table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) > tr > td:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) 
+{
+  border: none !important;
+  border-style: none !important;
+} */
+
+/* ...existing code... */
+/* ...existing code... */
+
+/* Remove borders for all table-related elements (including nested) under the container,
+   but skip any element that has an inline border style like "border:solid windowtext 1.0pt"
+   or an inline "border-right" style. Covers both ID spellings. */
+
+/*   #LeadderShipTemplate table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]),
+#LeadderShipTemplate table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) *:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]),
+#LeaderShipTemplate table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]),
+#LeaderShipTemplate table:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) *:not([style*="border:solid windowtext 1.0pt"]):not([style*="border-right:solid windowtext 1.0pt"]) {
+  border: none !important;
+  border-style: none !important;
+}*/
+
+
+.rte--ck5 .ck-content #LeadderShipTemplate table:not([style*="border:solid"]):not([style*="border-right:solid"]):not([style*="border-style:solid"]),
+.rte--ck5 .ck-content #LeadderShipTemplate td:not([style*="border:solid"]):not([style*="border-right:solid"]):not([style*="border-style:solid"]),
+.rte--ck5 .ck-content #LeadderShipTemplate th:not([style*="border:solid"]):not([style*="border-right:solid"]):not([style*="border-style:solid"]),
+.rte--ck5 .ck-content #LeadderShipTemplate tr:not([style*="border:solid"]):not([style*="border-right:solid"]):not([style*="border-style:solid"]) {
+    border: none !important;
+}

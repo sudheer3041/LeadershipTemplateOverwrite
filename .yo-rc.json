@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.3",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "leadership-template-overwrite",
+    "libraryId": "7c48a7e5-96f7-4141-91b9-c4f640498b0c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "leadership-template-overwrite",
+    "solutionShortDescription": "leadership-template-overwrite description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}
